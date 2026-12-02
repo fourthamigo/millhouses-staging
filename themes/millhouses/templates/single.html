@@ -1,0 +1,36 @@
+<!-- wp:template-part {"slug":"header","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
+<!-- wp:paragraph {"className":"mh-eyebrow"} -->
+<p class="mh-eyebrow"><a href="/blog/">Blog</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:post-title {"level":1} /-->
+<!-- wp:group {"style":{"spacing":{"blockGap":"0.5rem"}},"textColor":"muted","fontSize":"small","layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group has-muted-color has-text-color has-small-font-size">
+<!-- wp:paragraph -->
+<p>Published</p>
+<!-- /wp:paragraph -->
+<!-- wp:post-date /-->
+<!-- wp:paragraph -->
+<p>· Last updated</p>
+<!-- /wp:paragraph -->
+<!-- wp:post-date {"displayType":"modified"} /-->
+</div>
+<!-- /wp:group -->
+<!-- wp:post-featured-image {"aspectRatio":"16/9","style":{"border":{"radius":"12px"}}} /-->
+<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+<!-- wp:separator {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
+<hr class="wp-block-separator has-alpha-channel-opacity" style="margin-top:var(--wp--preset--spacing--40)"/>
+<!-- /wp:separator -->
+<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
+<p class="has-muted-color has-text-color has-small-font-size">This article explains general principles and isn't advice for your own circumstances. Rules and rates change, so check the date above, and speak to us before acting on anything here.</p>
+<!-- /wp:paragraph -->
+<!-- wp:post-navigation-link {"type":"previous","showTitle":true,"label":"Previous:"} /-->
+<!-- wp:post-navigation-link {"showTitle":true,"label":"Next:"} /-->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"cta","tagName":"div"} /-->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div"} /-->
