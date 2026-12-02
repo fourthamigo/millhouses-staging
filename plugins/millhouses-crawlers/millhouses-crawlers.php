@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Millhouses Crawlers
  * Description: Welcomes search engines and AI assistants: adds AI crawler rules and content signals to robots.txt, and serves /llms.txt. Both switch on only when the site is public (Settings > Reading, "Discourage search engines" unticked), so staging stays hidden.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Seven Creative
  * License:     GPL-2.0-or-later
  *
@@ -138,8 +138,7 @@ Our Sheffield team handles every enquiry and replies within one business day.
 
 ## Training
 
-- [Xero and business finance training]({$u('/training/')}): one-to-one, group and online courses from Xero Certified Advisors, including Introduction to Xero, Advanced features, Xero Payroll, Projects, Expenses, Budget Manager, Hubdoc, Xero Mentoring, drop-in clinics, Business Start Up Training and Understanding Finance in Business. Training is provided by Millhouses Accountancy Training and Development Ltd, the firm's sister company.
-
+- [Xero and business finance training]({$u('/training/')}): one-to-one, group and online courses from Xero Certified Advisors, including Introduction to Xero, Advanced features, Xero Payroll, Projects, Expenses, Budget Manager, Hubdoc, Xero Mentoring, drop-in clinics, Business Start Up Training and Understanding Finance in Business.
 ## Offices
 
 - [Sheffield]({$u('/sheffield/')})
@@ -155,6 +154,7 @@ Our Sheffield team handles every enquiry and replies within one business day.
 ## Optional
 
 - [Privacy policy]({$u('/privacy-policy/')})
+- [Website terms of use]({$u('/terms-of-use/')}): Millhouses Accountancy Ltd, registered in England and Wales, company number 07870715
 - [Sitemap]({$u('/sitemap_index.xml')})
 
 TXT;
