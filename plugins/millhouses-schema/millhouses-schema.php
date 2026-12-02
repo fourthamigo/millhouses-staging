@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Millhouses Schema
- * Description: Adds the business (AccountingService), its founder and the training company to Yoast's schema graph, using Yoast's own @id values. Edit the facts in millhouses_schema_facts().
- * Version: 0.1.0
+ * Description: Adds the business (AccountingService) and its founder to Yoast's schema graph, using Yoast's own @id values. Edit the facts in millhouses_schema_facts().
+ * Version: 0.2.0
  * Author: Seven Creative
  * Requires PHP: 8.1
  * License: GPL-2.0-or-later
@@ -19,7 +19,7 @@ defined( 'ABSPATH' ) || exit;
 function millhouses_schema_facts() {
 	return array(
 		'name'          => 'Millhouses Accountancy',
-		'legal_name'    => '', // Registered company name: to confirm with the client.
+		'legal_name'    => 'Millhouses Accountancy Ltd',
 		'company_no'    => '07870715',
 		'vat_id'        => 'GB156854575',
 		'founded'       => '2011-12',
@@ -63,10 +63,6 @@ function millhouses_schema_facts() {
 			'image'     => '/wp-content/uploads/2020/06/jason-scholey-1.jpg',
 			'url'       => '/about-us/',
 		),
-		'training_company' => array(
-			'name' => 'Millhouses Accountancy Training and Development Ltd',
-			'url'  => '/training/',
-		),
 	);
 }
 
@@ -85,14 +81,13 @@ function millhouses_schema_address( array $address ) {
 }
 
 /**
- * Build the organisation, founder and training-company nodes.
+ * Build the organisation and founder nodes.
  */
 function millhouses_schema_nodes() {
 	$f        = millhouses_schema_facts();
 	$org_id   = home_url( '/#organization' );
 	$logo_id  = home_url( '/#/schema/logo/image/' );
 	$jason_id = home_url( '/#/schema/person/jason-scholey' );
-	$train_id = home_url( '/#/schema/organization/training' );
 
 	$org = array(
 		'@type'       => 'AccountingService',
@@ -114,7 +109,6 @@ function millhouses_schema_nodes() {
 		'foundingDate' => $f['founded'],
 		'founder'     => array( '@id' => $jason_id ),
 		'knowsAbout'  => $f['knows_about'],
-		'subOrganization' => array( '@id' => $train_id ),
 	);
 
 	if ( $f['legal_name'] ) {
@@ -158,15 +152,7 @@ function millhouses_schema_nodes() {
 		'worksFor' => array( '@id' => $org_id ),
 	);
 
-	$training = array(
-		'@type'              => 'Organization',
-		'@id'                => $train_id,
-		'name'               => $f['training_company']['name'],
-		'url'                => millhouses_schema_url( $f['training_company']['url'] ),
-		'parentOrganization' => array( '@id' => $org_id ),
-	);
-
-	return array( $org, $jason, $training );
+	return array( $org, $jason );
 }
 
 /**
