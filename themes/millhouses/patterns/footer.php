@@ -82,10 +82,10 @@
 <!-- wp:group {"align":"wide","className":"mh-legal","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group alignwide mh-legal">
 <!-- wp:paragraph -->
-<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> Millhouses Accountancy · Company number 07870715 · VAT number 156 8545 75</p>
+<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> Millhouses Accountancy Ltd · Registered in England and Wales, company number 07870715 · Registered office: Millhouses Business Centre, 2–4 Abbeydale Road South, Sheffield S7 2QN · VAT number GB 156 8545 75</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="/privacy-policy/">Privacy policy</a></p>
+<p><a href="/privacy-policy/">Privacy policy</a> · <a href="/terms-of-use/">Terms of use</a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
