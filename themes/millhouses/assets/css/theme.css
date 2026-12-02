@@ -131,3 +131,10 @@ ul.is-style-checks li::before {
 }
 .wpcf7 input[type="submit"]:hover { background: var(--wp--preset--color--primary-dark); }
 span.wpcf7-list-item { display: block; }
+
+/* Header on small screens: smaller logo, compact button that never wraps */
+.mh-header-cta .wp-block-button__link { white-space: nowrap; }
+@media (max-width: 600px) {
+	.mh-header .mh-logo img { height: 30px; width: auto !important; }
+	.mh-header-cta .wp-block-button__link { padding: 0.55rem 0.9rem; font-size: 0.9375rem; }
+}
