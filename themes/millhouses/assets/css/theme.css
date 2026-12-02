@@ -138,3 +138,18 @@ span.wpcf7-list-item { display: block; }
 	.mh-header .mh-logo img { height: 30px; width: auto !important; }
 	.mh-header-cta .wp-block-button__link { padding: 0.55rem 0.9rem; font-size: 0.9375rem; }
 }
+
+/* Tables: clear header, readable rows, scroll sideways on small screens */
+.wp-block-table { overflow-x: auto; }
+.wp-block-table table { border-collapse: collapse; width: 100%; font-size: var(--wp--preset--font-size--medium); }
+.wp-block-table th,
+.wp-block-table td { border: 1px solid var(--wp--preset--color--line); padding: 0.7rem 0.9rem; text-align: left; vertical-align: top; }
+.wp-block-table thead th { background: var(--wp--preset--color--tint); font-family: var(--wp--preset--font-family--heading); font-weight: 700; }
+.wp-block-table tbody tr:nth-child(even) td { background: var(--wp--preset--color--mist); }
+
+/* Package comparison: centred columns, emphasised ticks */
+.mh-packages th:not(:first-child),
+.mh-packages td:not(:first-child) { text-align: center; white-space: nowrap; width: 15%; }
+.mh-packages td:not(:first-child) { color: var(--wp--preset--color--accent); font-weight: 700; }
+.mh-packages tbody tr:last-child td { background: var(--wp--preset--color--tint); color: var(--wp--preset--color--ink); }
+@media (max-width: 600px) { .mh-packages table { min-width: 520px; } }
